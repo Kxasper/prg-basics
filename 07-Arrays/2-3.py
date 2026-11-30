@@ -15,6 +15,7 @@ for x in monthly_expenses:
     for y in x:
         total+=y
 
+print(monthly_expenses[0][0])
 # Print expenses
 print('MONTHLY EXPENSES')
 print('----------------')
