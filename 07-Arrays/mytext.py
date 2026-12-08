@@ -20,9 +20,4 @@ def posort_wrazy(array):
     return tablica
     
 def sort_automat(array):
-    alfabetycznie=[]
-    for x in array.split():
-        alfabetycznie.append(x)
-    alfabetycznie=sorted(alfabetycznie)
-    return alfabetycznie
-
+    return sorted(array.split(), key=str.lower)
