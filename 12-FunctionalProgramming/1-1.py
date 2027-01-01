@@ -1,4 +1,3 @@
-import statistics
 ###
 # Calculates arithmetic mean of two integer numbers
 #
